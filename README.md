@@ -30,3 +30,7 @@ Shows, creates, or manages branches in a repository.
 
 ### git merge
 Combines changes from one branch into another branch.
+
+## What I learned today
+
+Today I learned how to edit a file, stage changes, commit them, and push them to GitHub.
